@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "./animations.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --xg-bg: #FAFAFA;
+    --xg-surface: #FFFFFF;
+    --xg-border: #E4E4E7;
+    --xg-text: #18181B;
+    --xg-muted: #71717A;
+  }
+
+  .dark {
+    --xg-bg: #09090B;
+    --xg-surface: #111113;
+    --xg-border: #27272A;
+    --xg-text: #F4F4F5;
+    --xg-muted: #A1A1AA;
+  }
+
+  html {
+    font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--xg-bg);
+    color: var(--xg-text);
+  }
+}
+
+.xg-dot-grid {
+  background-image: radial-gradient(circle, rgba(113, 113, 122, 0.22) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.dark .xg-dot-grid {
+  background-image: radial-gradient(circle, rgba(161, 161, 170, 0.16) 1px, transparent 1px);
+}
+
+.xg-checker {
+  background-color: #f4f4f5;
+  background-image:
+    linear-gradient(45deg, rgba(161, 161, 170, 0.14) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(161, 161, 170, 0.14) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(161, 161, 170, 0.14) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(161, 161, 170, 0.14) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.dark .xg-checker {
+  background-color: #141417;
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.05) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.05) 75%);
+}
+
+.xg-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.xg-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.xg-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.25);
+  border-radius: 9999px;
+}
+
+.xg-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.45);
+}
