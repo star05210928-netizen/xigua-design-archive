@@ -5,8 +5,9 @@
 
 @layer base {
   :root {
-    --xg-bg: #FAFAFA;
+    --xg-bg: #F4F4F5;
     --xg-surface: #FFFFFF;
+    --xg-panel: #FAFAFA;
     --xg-border: #E4E4E7;
     --xg-text: #18181B;
     --xg-muted: #71717A;
@@ -15,14 +16,18 @@
   .dark {
     --xg-bg: #09090B;
     --xg-surface: #111113;
+    --xg-panel: #141417;
     --xg-border: #27272A;
     --xg-text: #F4F4F5;
     --xg-muted: #A1A1AA;
   }
 
-  html {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
     font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
-    scroll-behavior: smooth;
   }
 
   body {
