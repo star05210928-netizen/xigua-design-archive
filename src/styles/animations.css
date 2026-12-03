@@ -263,3 +263,45 @@
   0%, 10%, 100% { transform: translateY(18px) scale(0.92); opacity: 0; }
   22%, 78% { transform: translateY(0) scale(1); opacity: 1; }
 }
+
+/* 玻璃拟态交互动画 */
+@keyframes xg-glass-orb-a {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(26px, -12px) scale(1.12); }
+}
+
+@keyframes xg-glass-orb-b {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(-24px, 14px) scale(0.92); }
+}
+
+@keyframes xg-glass-tab-glow {
+  0%, 22%, 100% { transform: translateX(0px); }
+  33%, 55% { transform: translateX(42px); }
+  66%, 88% { transform: translateX(84px); }
+}
+
+@keyframes xg-glass-pill-expand {
+  0%, 28%, 100% { width: 72px; }
+  45%, 82% { width: 92px; }
+}
+
+@keyframes xg-glass-pill-label {
+  0%, 28%, 100% { opacity: 0.92; max-width: 40px; }
+  45%, 82% { opacity: 1; max-width: 60px; }
+}
+
+@keyframes xg-glass-menu-pop {
+  0%, 16%, 100% { opacity: 0; transform: translateY(8px) scale(0.95); }
+  30%, 78% { opacity: 1; transform: translateY(0px) scale(1); }
+}
+
+@keyframes xg-glass-fan-left {
+  0%, 100% { transform: rotate(-10deg) translateY(2px); }
+  50% { transform: rotate(-13deg) translateY(-2px); }
+}
+
+@keyframes xg-glass-fan-right {
+  0%, 100% { transform: rotate(9deg) translateY(2px); }
+  50% { transform: rotate(12deg) translateY(-2px); }
+}
